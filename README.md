@@ -15,14 +15,14 @@
 
 | Project | What it is |
 |---|---|
+| **90 SECONDS** | An interactive fire-survival training game built at the IFM PAN 2 World Model Build Day hackathon (Dec 13, 2026) — the player writes free-text actions, a game engine holds the world state and decides outcomes (for example a door blocked by fire), the FastPAN2 world model renders each outcome as video, and an AI debriefs the player on their survival choices at the end.<br/><sub>World models · AI</sub> |
 | **[AMIR Alert](https://github.com/FullStraing/amir-alert)**<br/>[live site](https://fullstraing.github.io/amir-alert/) | A child-safety alert prototype for Kyrgyzstan, named after a boy lost in the Ala-Archa mountains. Proposed to the Ministry of Emergency Situations as a pilot for the future Ala-Archa rescue service.<br/><sub>JavaScript · GitHub Pages</sub> |
 | **[BilimTube](https://github.com/FullStraing/BilimTube)** | An AI learning app for kids. I was the tech lead; we shipped it to its first 100 users.<br/><sub>AI · Education</sub> |
 | **RollPay** | Autonomous payroll preparation and reconciliation for small service businesses — pulls records from Jobber, QuickBooks and Gusto, runs 23 deterministic checks, and texts the person who knows when records conflict. Finalist at SJSU's Silicon Valley Innovation Challenge 2026.<br/><sub>Payroll automation · Integrations</sub> |
-| **Loyalty cards for cafés** | A Wallet loyalty system for small cafés in Kyrgyzstan: digital stamp cards in Apple/Google Wallet with QR codes instead of plastic.<br/><sub>Wallet passes · QR</sub> |
 | **[leetcode-grind](https://github.com/FullStraing/leetcode-grind)** | Tested Python solutions for my LeetCode grind (2 problems a day), with a CLI progress tracker.<br/><sub>Python · pytest</sub> |
 
-## Hackathons
 
+## Hackathons
 | Event | Result |
 |---|---|
 | AIE × MLH Hackathon @ Code Summit, SF (2026) | 🥇 **1st place** — *Muscle Memory* |
