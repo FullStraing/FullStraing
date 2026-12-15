@@ -21,7 +21,6 @@
 | **RollPay** | Autonomous payroll preparation and reconciliation for small service businesses — pulls records from Jobber, QuickBooks and Gusto, runs 23 deterministic checks, and texts the person who knows when records conflict. Finalist at SJSU's Silicon Valley Innovation Challenge 2026.<br/><sub>Payroll automation · Integrations</sub> |
 | **[leetcode-grind](https://github.com/FullStraing/leetcode-grind)** | Tested Python solutions for my LeetCode grind (2 problems a day), with a CLI progress tracker.<br/><sub>Python · pytest</sub> |
 
-
 ## Hackathons
 | Event | Result |
 |---|---|
